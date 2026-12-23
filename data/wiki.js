@@ -35,6 +35,10 @@ window.WIKI_PAGES = [
       {
         "title": "À définir",
         "body": "Proportions exactes, silhouette, matériaux et références visuelles définitives."
+      },
+      {
+        "title": "Références visuelles",
+        "body": "Choix reporté : rechercher ensemble des références avant de les intégrer au wiki ; aucun modèle définitif validé."
       }
     ]
   },
@@ -42,14 +46,14 @@ window.WIKI_PAGES = [
     "id": "page-3",
     "group": "Personnages",
     "title": "Caméra et déplacements",
-    "body": "Caméra troisième personne dynamique ; déplacements fluides et équilibrés ; sprint illimité ; saut classique ; roulade ; clavier et souris.",
+    "body": "Caméra troisième personne dynamique inspirée de Helldivers 2, rapprochement au-dessus de l'épaule et vitesse réduite en visée. Déplacements fluides, sprint illimité, saut simple initial, roulade, aucun accroupissement ni escalade. Dégâts de chute uniquement pour les grandes chutes. AZERTY par défaut, touches modifiables.",
     "status": "Partiel",
     "type": "general",
     "images": [],
     "sections": [
       {
         "title": "Décisions confirmées",
-        "body": "Pas de manette prévue actuellement. Interactions classiques uniquement, sans emotes."
+        "body": "Clavier et souris uniquement. Double saut déblocable via équipement de pantalon ou bottes (emplacement à décider). Roulade avec recharge courte et réduction des dégâts."
       },
       {
         "title": "Propositions à valider",
@@ -57,7 +61,11 @@ window.WIKI_PAGES = [
       },
       {
         "title": "À définir",
-        "body": "Vitesses, hauteur de saut, durée et recharge de roulade, invulnérabilité éventuelle, distances et transitions de caméra, touches exactes."
+        "body": "Vitesses, hauteur de saut, durée de roulade, distances de caméra, seuil de chute, emplacement du double saut, touches exactes. Collision caméra et sensibilité réglable proposées."
+      },
+      {
+        "title": "Paramètres provisoires à tester",
+        "body": "Recharge de roulade 1,5 s ; réduction de dégâts 90 à 95 %. Proposition : recharge à la fin de la roulade, réduction uniquement pendant celle-ci."
       }
     ]
   },
@@ -199,7 +207,16 @@ window.WIKI_PAGES = [
     "status": "Partiel",
     "type": "general",
     "images": [],
-    "sections": []
+    "sections": [
+      {
+        "title": "Ramassage confirmé",
+        "body": "Minerais cassés et butin de monstres déposés au sol, ramassage automatique à proximité si place disponible ; sinon restent au sol. Équipements récupérables par interaction manuelle."
+      },
+      {
+        "title": "Règle réseau",
+        "body": "Le serveur valide chaque collecte et empêche la duplication."
+      }
+    ]
   },
   {
     "id": "page-18",
@@ -219,7 +236,12 @@ window.WIKI_PAGES = [
     "status": "Partiel",
     "type": "general",
     "images": [],
-    "sections": []
+    "sections": [
+      {
+        "title": "Mobilité et éclairage",
+        "body": "Double saut déblocable via pantalon ou bottes, emplacement à décider. Lampe frontale améliorable ; batterie illimitée."
+      }
+    ]
   },
   {
     "id": "page-20",
@@ -259,7 +281,12 @@ window.WIKI_PAGES = [
     "status": "À définir",
     "type": "general",
     "images": [],
-    "sections": []
+    "sections": [
+      {
+        "title": "Identification du coéquipier",
+        "body": "Pseudo et contour visibles à travers les murs. Indication de santé par barre ou contour coloré vert/orange/rouge : choix final à confirmer. Proposition : seuils >60 %, 26–60 %, ≤25 %, symbole à terre et indication HUD accessible."
+      }
+    ]
   },
   {
     "id": "page-24",
@@ -325,7 +352,7 @@ window.WIKI_PAGES = [
     "id": "page-30",
     "group": "Suivi",
     "title": "Historique",
-    "body": "V0.1 : fondations et règles. V0.2 : identité, base, Drill Tank et missions. V0.2.1 — Décisions sur les personnages, déplacements et personnalisation. Prochaine discussion : caméra, roulade, interactions et animations détaillées. Aucun développement du jeu autorisé.",
+    "body": "V0.1 : fondations et règles. V0.2 : identité, base, Drill Tank et missions. V0.2.1 — Décisions sur les personnages, déplacements et personnalisation. Prochaine discussion : caméra, roulade, interactions et animations détaillées. Aucun développement du jeu autorisé. Questionnaire 02 : caméra, roulade, mobilité, lampe, collecte et identification du coéquipier précisés. Paramètres provisoires distingués des décisions confirmées.",
     "status": "Partiel",
     "type": "general",
     "images": [],
@@ -655,7 +682,7 @@ window.WIKI_PAGES = [
     "id": "page-63",
     "group": "Accueil",
     "title": "Dernières modifications",
-    "body": "V0.2 — Identité et boucle de jeu. V0.2.1 — Restructuration du wiki, fiches spécialisées, statuts, exports et boîte à idées. V0.2.1 — Décisions sur les personnages, déplacements et personnalisation. Prochaine discussion : caméra, roulade, interactions et animations détaillées.",
+    "body": "V0.2 — Identité et boucle de jeu. V0.2.1 — Restructuration du wiki, fiches spécialisées, statuts, exports et boîte à idées. V0.2.1 — Décisions sur les personnages, déplacements et personnalisation. Prochaine discussion : caméra, roulade, interactions et animations détaillées. Questionnaire 02 : caméra, roulade, mobilité, lampe, collecte et identification du coéquipier précisés. Paramètres provisoires distingués des décisions confirmées.",
     "type": "general",
     "status": "À définir",
     "images": [],
@@ -717,11 +744,11 @@ window.WIKI_PAGES = [
     "sections": [
       {
         "title": "Décisions confirmées",
-        "body": "Trois couleurs indépendantes, large choix de couleurs ; aucun changement de modèle ou de silhouette."
+        "body": "Station gratuite avec toutes les couleurs, trois zones indépendantes, aucun changement de modèle."
       },
       {
         "title": "Propositions à valider",
-        "body": "Zones principale (tissu), secondaire (protections), tertiaire (détails) ; sélecteur libre, aperçu immédiat, gratuité."
+        "body": "Zones tissu, protections, détails ; sélecteur libre et aperçu immédiat."
       },
       {
         "title": "Exigences techniques",
@@ -745,6 +772,10 @@ window.WIKI_PAGES = [
       {
         "title": "À valider",
         "body": "Affichage de l'outil de minage lorsqu'il est utilisé ; autres objets tenus en main."
+      },
+      {
+        "title": "Équipement transporté",
+        "body": "Trois armes et un outil de minage ; sélection par touches numériques ou molette."
       }
     ]
   },
@@ -760,6 +791,25 @@ window.WIKI_PAGES = [
       {
         "title": "À définir",
         "body": "Liste des animations, transitions, locomotion, sprint, saut, roulade, minage, combat, interactions, mort et réanimation ; synchronisation réseau."
+      },
+      {
+        "title": "Décisions confirmées",
+        "body": "Interactions avec stations et objets par pression d'une touche. Changement d'arme rapide et naturel, via touches numériques ou molette."
+      }
+    ]
+  },
+  {
+    "id": "page-71",
+    "group": "Personnages",
+    "title": "Lampe frontale et visibilité",
+    "body": "Lampe frontale activable/désactivable par touche, batterie illimitée, améliorable pour mieux voir.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "À définir",
+        "body": "Portée, puissance, largeur de faisceau et niveaux. Grottes plus sombres et brouillard croissant selon les vagues : idées non validées."
       }
     ]
   }
