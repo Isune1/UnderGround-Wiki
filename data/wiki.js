@@ -23,27 +23,49 @@ window.WIKI_PAGES = [
     "id": "page-2",
     "group": "Personnages",
     "title": "Apparence",
-    "body": "Petits humains stylisés, mélange de mineurs industriels et de combinaisons d'astronautes. Casques, protections et équipements futuristes. Les proportions exactes restent à valider.",
+    "body": "Les deux mineurs utilisent le même modèle 3D original : humain stylisé, combinaison de mineur futuriste inspirée des astronautes, visière opaque et lampe frontale. Low poly détaillé.",
     "status": "Partiel",
     "type": "general",
     "images": [],
-    "sections": []
+    "sections": [
+      {
+        "title": "Décisions confirmées",
+        "body": "Modèle unique partagé ; aucune classe ni capacité exclusive ; différences de statistiques uniquement selon les équipements."
+      },
+      {
+        "title": "À définir",
+        "body": "Proportions exactes, silhouette, matériaux et références visuelles définitives."
+      }
+    ]
   },
   {
     "id": "page-3",
     "group": "Personnages",
     "title": "Caméra et déplacements",
-    "body": "Troisième personne confirmée. Distance, visée, mouvements, endurance, personnalisation, classes, lampe et animations : prochaine discussion.",
+    "body": "Caméra troisième personne dynamique ; déplacements fluides et équilibrés ; sprint illimité ; saut classique ; roulade ; clavier et souris.",
     "status": "Partiel",
     "type": "general",
     "images": [],
-    "sections": []
+    "sections": [
+      {
+        "title": "Décisions confirmées",
+        "body": "Pas de manette prévue actuellement. Interactions classiques uniquement, sans emotes."
+      },
+      {
+        "title": "Propositions à valider",
+        "body": "Caméra rapprochée pendant la visée, collision caméra/parois, sensibilité réglable."
+      },
+      {
+        "title": "À définir",
+        "body": "Vitesses, hauteur de saut, durée et recharge de roulade, invulnérabilité éventuelle, distances et transitions de caméra, touches exactes."
+      }
+    ]
   },
   {
     "id": "page-4",
     "group": "Base",
     "title": "Stations",
-    "body": "Base physique commune et persistante. Stations de fabrication et amélioration des armes, armures et robots compagnons ; dépôt et stockage des ressources. Construction hybride prévue. Organisation détaillée à définir.",
+    "body": "Base physique commune et persistante. Stations de fabrication et amélioration des armes, armures et robots compagnons ; dépôt et stockage des ressources. Construction hybride prévue. Organisation détaillée à définir. Une station de personnalisation des trois couleurs de combinaison est confirmée.",
     "status": "Partiel",
     "type": "general",
     "images": [],
@@ -193,7 +215,7 @@ window.WIKI_PAGES = [
     "id": "page-19",
     "group": "Armures",
     "title": "Équipements",
-    "body": "Fabrication et amélioration à la base. Fiches à définir.",
+    "body": "Fabrication et amélioration à la base. Fiches à définir. Les améliorations d'armure et de sac à dos ne changent pas le modèle visible du personnage.",
     "status": "Partiel",
     "type": "general",
     "images": [],
@@ -303,7 +325,7 @@ window.WIKI_PAGES = [
     "id": "page-30",
     "group": "Suivi",
     "title": "Historique",
-    "body": "V0.1 : fondations et règles. V0.2 : identité, base, Drill Tank et missions. Prochaine discussion : personnage, caméra et déplacements. Aucun développement du jeu autorisé.",
+    "body": "V0.1 : fondations et règles. V0.2 : identité, base, Drill Tank et missions. V0.2.1 — Décisions sur les personnages, déplacements et personnalisation. Prochaine discussion : caméra, roulade, interactions et animations détaillées. Aucun développement du jeu autorisé.",
     "status": "Partiel",
     "type": "general",
     "images": [],
@@ -633,7 +655,7 @@ window.WIKI_PAGES = [
     "id": "page-63",
     "group": "Accueil",
     "title": "Dernières modifications",
-    "body": "V0.2 — Identité et boucle de jeu. V0.2.1 — Restructuration du wiki, fiches spécialisées, statuts, exports et boîte à idées. Prochaine discussion : personnages et déplacements.",
+    "body": "V0.2 — Identité et boucle de jeu. V0.2.1 — Restructuration du wiki, fiches spécialisées, statuts, exports et boîte à idées. V0.2.1 — Décisions sur les personnages, déplacements et personnalisation. Prochaine discussion : caméra, roulade, interactions et animations détaillées.",
     "type": "general",
     "status": "À définir",
     "images": [],
@@ -683,5 +705,62 @@ window.WIKI_PAGES = [
     "status": "À définir",
     "images": [],
     "sections": []
+  },
+  {
+    "id": "page-68",
+    "group": "Personnages",
+    "title": "Personnalisation des couleurs",
+    "body": "Station dédiée dans la base permettant de personnaliser individuellement trois zones de couleur de la même combinaison.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Décisions confirmées",
+        "body": "Trois couleurs indépendantes, large choix de couleurs ; aucun changement de modèle ou de silhouette."
+      },
+      {
+        "title": "Propositions à valider",
+        "body": "Zones principale (tissu), secondaire (protections), tertiaire (détails) ; sélecteur libre, aperçu immédiat, gratuité."
+      },
+      {
+        "title": "Exigences techniques",
+        "body": "Persistance individuelle et synchronisation des couleurs entre joueurs ; matériaux paramétrables sans duplication du modèle."
+      }
+    ]
+  },
+  {
+    "id": "page-69",
+    "group": "Personnages",
+    "title": "Équipements visibles et statistiques",
+    "body": "Seule l'arme équipée change visuellement selon l'équipement. Les améliorations d'armure et de sac à dos sont invisibles.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Décisions confirmées",
+        "body": "Même casque, combinaison et sac à dos de base pour tous ; statistiques variables selon les équipements ; armes rangées non affichées."
+      },
+      {
+        "title": "À valider",
+        "body": "Affichage de l'outil de minage lorsqu'il est utilisé ; autres objets tenus en main."
+      }
+    ]
+  },
+  {
+    "id": "page-70",
+    "group": "Personnages",
+    "title": "Animations et interactions",
+    "body": "Animations naturelles et stylisées ; interactions classiques uniquement.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "À définir",
+        "body": "Liste des animations, transitions, locomotion, sprint, saut, roulade, minage, combat, interactions, mort et réanimation ; synchronisation réseau."
+      }
+    ]
   }
 ];
