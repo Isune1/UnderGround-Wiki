@@ -3,7 +3,7 @@ window.WIKI_PAGES = [
     "id": "page-0",
     "group": "Accueil",
     "title": "Présentation générale",
-    "body": "UnderGround est un jeu 3D coopératif de minage, combat et extraction. Deux mineurs explorent les profondeurs terrestres, rapportent des ressources et améliorent leur base. PC Windows, troisième personne, low poly détaillé. Phase de conception V0.2.",
+    "body": "UnderGround est un jeu 3D coopératif de minage, combat et extraction. Deux mineurs explorent les profondeurs terrestres, rapportent des ressources et améliorent leur équipement à la base. PC Windows, troisième personne, low poly détaillé. Phase de conception V0.2.2 : personnages, santé et entraide.",
     "status": "Partiel",
     "type": "general",
     "images": [],
@@ -66,6 +66,10 @@ window.WIKI_PAGES = [
       {
         "title": "Paramètres provisoires à tester",
         "body": "Recharge de roulade 1,5 s ; réduction de dégâts 90 à 95 %. Proposition : recharge à la fin de la roulade, réduction uniquement pendant celle-ci."
+      },
+      {
+        "title": "Précisions combat",
+        "body": "Tir allié désactivé. Dégâts environnementaux (lave, poison, froid, chaleur, etc.) actifs ; seuils, durées et protections à définir."
       }
     ]
   },
@@ -77,7 +81,12 @@ window.WIKI_PAGES = [
     "status": "Partiel",
     "type": "general",
     "images": [],
-    "sections": []
+    "sections": [
+      {
+        "title": "Retour d'expédition",
+        "body": "À la base, restauration complète des PV et du bouclier disponible. Les ressources déjà déposées ne sont pas perdues lors d'un échec de mission."
+      }
+    ]
   },
   {
     "id": "page-5",
@@ -177,7 +186,12 @@ window.WIKI_PAGES = [
     "status": "Partiel",
     "type": "general",
     "images": [],
-    "sections": []
+    "sections": [
+      {
+        "title": "Fin de vague et réapparition",
+        "body": "Si un joueur est mort et que son partenaire termine la vague vivant, il réapparaît au Drill Tank. Voir Missions → Mort et pertes de mission pour les règles de butin. Ensuite, choix libre de continuer ou d'extraire."
+      }
+    ]
   },
   {
     "id": "page-15",
@@ -187,7 +201,12 @@ window.WIKI_PAGES = [
     "status": "En discussion",
     "type": "general",
     "images": [],
-    "sections": []
+    "sections": [
+      {
+        "title": "À définir",
+        "body": "Ce mode reste une proposition. Définir comment réapparaître sans fin de vague explicite (paliers ou autre mécanisme), avant de l'autoriser."
+      }
+    ]
   },
   {
     "id": "page-16",
@@ -203,7 +222,7 @@ window.WIKI_PAGES = [
     "id": "page-17",
     "group": "Minage et ressources",
     "title": "Minage et butin",
-    "body": "Système hybride évolutif. Minerais dans les grottes et butin des monstres. Dépôt à la base après extraction. Perte du butin de mission en cas d'échec ; modalités à définir.",
+    "body": "Minerais cassés et butin de monstres au sol ; collecte automatique à proximité si l'inventaire dispose de place. Équipements et végétaux collectés manuellement. Dépôt à la base après extraction.",
     "status": "Partiel",
     "type": "general",
     "images": [],
@@ -215,6 +234,10 @@ window.WIKI_PAGES = [
       {
         "title": "Règle réseau",
         "body": "Le serveur valide chaque collecte et empêche la duplication."
+      },
+      {
+        "title": "Pertes de ressources",
+        "body": "En mort individuelle définitive, perte de la moitié de chaque lot de butin de mission dans le sac. En échec des deux joueurs, perte intégrale du butin de la mission. Les réserves déjà stockées à la base restent intactes. Voir Missions → Mort et pertes de mission."
       }
     ]
   },
@@ -226,7 +249,12 @@ window.WIKI_PAGES = [
     "status": "Partiel",
     "type": "weapon",
     "images": [],
-    "sections": []
+    "sections": [
+      {
+        "title": "Arme initiale",
+        "body": "Le joueur commence avec un pistolet classique. Les munitions sont limitées et peuvent être fabriquées pendant une mission. Les caractéristiques du pistolet, les recettes et les autres armes restent à définir."
+      }
+    ]
   },
   {
     "id": "page-19",
@@ -240,6 +268,14 @@ window.WIKI_PAGES = [
       {
         "title": "Mobilité et éclairage",
         "body": "Double saut déblocable via pantalon ou bottes, emplacement à décider. Lampe frontale améliorable ; batterie illimitée."
+      },
+      {
+        "title": "Statistiques d'armure",
+        "body": "Les pièces d'armure peuvent ajouter des PV maximum, une capacité de bouclier et de la réduction de dégâts ; effets selon la pièce équipée. Les ensembles cohérents (partiels ou complets) donnent des bonus. Valeurs, pièces, seuils et bonus à définir."
+      },
+      {
+        "title": "Équipement initial",
+        "body": "Pioche classique, pistolet et sac à dos classique ; 100 PV, aucun bouclier au départ. Les premières pièces d'armure appropriées débloquent le bouclier."
       }
     ]
   },
@@ -271,20 +307,29 @@ window.WIKI_PAGES = [
     "status": "Partiel",
     "type": "general",
     "images": [],
-    "sections": []
+    "sections": [
+      {
+        "title": "Maquettes interactives",
+        "body": "Les aperçus de couleurs de combinaison, du contour d'allié et des barres de PV/bouclier sont uniquement des démonstrations de fonctionnement. Ne pas les utiliser comme références 3D finales."
+      }
+    ]
   },
   {
     "id": "page-23",
     "group": "Interfaces",
     "title": "Menus et HUD",
-    "body": "À définir : menu principal, création et chargement de monde, rejoindre, paramètres, HUD, inventaire et stations.",
-    "status": "À définir",
+    "body": "HUD de santé et de bouclier, identification des alliés et panneaux d'inventaire. Les menus, la position et l'apparence définitive des éléments restent à définir.",
+    "status": "Partiel",
     "type": "general",
     "images": [],
     "sections": [
       {
         "title": "Identification du coéquipier",
-        "body": "Pseudo et contour visibles à travers les murs. Indication de santé par barre ou contour coloré vert/orange/rouge : choix final à confirmer. Proposition : seuils >60 %, 26–60 %, ≤25 %, symbole à terre et indication HUD accessible."
+        "body": "Pseudo et silhouette en contour visibles à travers les murs. Couleur de contour évoluant progressivement avec la santé restante : vert → vert-orangé → orange → orange-rouge → rouge. Les valeurs de transition de l'aperçu sont illustratives, pas des seuils d'équilibrage."
+      },
+      {
+        "title": "Santé et bouclier",
+        "body": "Barre de PV toujours disponible ; au départ 100 PV sans bouclier. Afficher la barre de bouclier lorsqu'une pièce équipée en fournit. Indicateur supplémentaire pour joueur à terre et spectateur à concevoir ; proposition : afficher un symbole et le temps de réanimation, sans dépendre uniquement de la couleur."
       }
     ]
   },
@@ -306,7 +351,12 @@ window.WIKI_PAGES = [
     "status": "Partiel",
     "type": "general",
     "images": [],
-    "sections": []
+    "sections": [
+      {
+        "title": "États de santé et de mort",
+        "body": "Le serveur autoritaire valide dégâts, soin, bouclier, délais, réanimation, fin de vague, réapparition, retrait de butin et échec collectif. Les clients répliquent les états vivant/à terre/mort/spectateur ; actualisent contour et HUD ; un spectateur observe la caméra de son partenaire sans contrôler celui-ci."
+      }
+    ]
   },
   {
     "id": "page-26",
@@ -316,7 +366,12 @@ window.WIKI_PAGES = [
     "status": "Partiel",
     "type": "general",
     "images": [],
-    "sections": []
+    "sections": [
+      {
+        "title": "Séparation de la progression et du risque",
+        "body": "Conserver les ressources déposées, la progression de base et les déblocages acquis. Le butin temporaire de mission est distinct du stockage persistant. Les règles précises sur les équipements perdus lors d'un échec complet restent à confirmer ; appliquer les pertes sans duplication ni sauvegarde incohérente."
+      }
+    ]
   },
   {
     "id": "page-27",
@@ -326,7 +381,12 @@ window.WIKI_PAGES = [
     "status": "Partiel",
     "type": "general",
     "images": [],
-    "sections": []
+    "sections": [
+      {
+        "title": "Interprétation des maquettes et des valeurs",
+        "body": "Les aperçus interactifs du wiki illustrent des mécaniques. Les couleurs, seuils et valeurs étiquetés comme exemples ne sont ni des références visuelles définitives ni des réglages validés. En cas d'ambiguïté, demander au propriétaire ; les décisions confirmées priment sur les propositions."
+      }
+    ]
   },
   {
     "id": "page-28",
@@ -352,7 +412,7 @@ window.WIKI_PAGES = [
     "id": "page-30",
     "group": "Suivi",
     "title": "Historique",
-    "body": "V0.1 : fondations et règles. V0.2 : identité, base, Drill Tank et missions. V0.2.1 — Décisions sur les personnages, déplacements et personnalisation. Prochaine discussion : caméra, roulade, interactions et animations détaillées. Aucun développement du jeu autorisé. Questionnaire 02 : caméra, roulade, mobilité, lampe, collecte et identification du coéquipier précisés. Paramètres provisoires distingués des décisions confirmées.",
+    "body": "V0.1 : fondations et règles. V0.2 : identité, base, Drill Tank et missions. V0.2.1 : questionnaires 01–02 sur personnages, mobilité, couleurs, lampe et collecte. V0.2.2 : questionnaire 03 sur santé, soins, réanimation, mort, risques d'extraction et munitions ; aperçu des couleurs et du HUD. Aucun développement du jeu autorisé.",
     "status": "Partiel",
     "type": "general",
     "images": [],
@@ -676,17 +736,39 @@ window.WIKI_PAGES = [
     "type": "general",
     "status": "À définir",
     "images": [],
-    "sections": []
+    "sections": [
+      {
+        "title": "Point de reprise",
+        "body": "Questionnaire 03 intégré. Prochaine discussion : inventaire, risque d'extraction et munitions/craft pendant une mission. Étapes de développement toujours provisoires."
+      }
+    ]
   },
   {
     "id": "page-63",
     "group": "Accueil",
     "title": "Dernières modifications",
-    "body": "V0.2 — Identité et boucle de jeu. V0.2.1 — Restructuration du wiki, fiches spécialisées, statuts, exports et boîte à idées. V0.2.1 — Décisions sur les personnages, déplacements et personnalisation. Prochaine discussion : caméra, roulade, interactions et animations détaillées. Questionnaire 02 : caméra, roulade, mobilité, lampe, collecte et identification du coéquipier précisés. Paramètres provisoires distingués des décisions confirmées.",
+    "body": "V0.2.2 — Questionnaire 03 : santé, bouclier, réanimation, pertes en mission, soins et munitions. Aperçus interactifs et lecture des fiches améliorée.",
     "type": "general",
-    "status": "À définir",
+    "status": "Partiel",
     "images": [],
-    "sections": []
+    "sections": [
+      {
+        "title": "V0.2.2 — Santé et coopération",
+        "body": "100 PV au départ, bouclier via armure, régénération faible hors combat, joueur rampant à terre, 120 s de délai, 6 s de réanimation, 25 % de PV au réveil, spectateur et retour en fin de vague, règles de pertes, plantes et munitions. Contour allié progressif à cinq couleurs."
+      },
+      {
+        "title": "V0.2.1 — Personnages et navigation",
+        "body": "Trois couleurs de combinaison, caméra dynamique, déplacement, roulade, collecte, lampe frontale, fiches et exports."
+      },
+      {
+        "title": "V0.2 — Identité et boucle",
+        "body": "Univers, base, Drill Tank, mines, combat, extraction."
+      },
+      {
+        "title": "À discuter ensuite",
+        "body": "Préciser les pertes d'équipement lors d'un échec collectif et concevoir les munitions, l'inventaire et le craft en mission."
+      }
+    ]
   },
   {
     "id": "page-64",
@@ -753,6 +835,10 @@ window.WIKI_PAGES = [
       {
         "title": "Exigences techniques",
         "body": "Persistance individuelle et synchronisation des couleurs entre joueurs ; matériaux paramétrables sans duplication du modèle."
+      },
+      {
+        "title": "Aperçu interactif",
+        "body": "Les trois zones de la maquette peuvent être colorées indépendamment. Cette silhouette schématique ne constitue pas un modèle 3D ni une référence artistique finale."
       }
     ]
   },
@@ -776,6 +862,10 @@ window.WIKI_PAGES = [
       {
         "title": "Équipement transporté",
         "body": "Trois armes et un outil de minage ; sélection par touches numériques ou molette."
+      },
+      {
+        "title": "Équipement de départ",
+        "body": "Pioche classique, pistolet et sac à dos classique. 100 PV, aucune capacité de bouclier avant équipement de pièces d'armure appropriées."
       }
     ]
   },
@@ -795,6 +885,10 @@ window.WIKI_PAGES = [
       {
         "title": "Décisions confirmées",
         "body": "Interactions avec stations et objets par pression d'une touche. Changement d'arme rapide et naturel, via touches numériques ou molette."
+      },
+      {
+        "title": "Animations liées à la santé",
+        "body": "Prévoir état à terre, déplacement rampant lent, réanimation par le partenaire, retour debout et transition vers le mode spectateur lorsque le délai expire. Détails et durées d'animation à définir."
       }
     ]
   },
@@ -810,6 +904,137 @@ window.WIKI_PAGES = [
       {
         "title": "À définir",
         "body": "Portée, puissance, largeur de faisceau et niveaux. Grottes plus sombres et brouillard croissant selon les vagues : idées non validées."
+      }
+    ]
+  },
+  {
+    "id": "page-72",
+    "group": "Personnages",
+    "title": "Santé, bouclier et soins",
+    "body": "Système de PV et bouclier énergétique. Le mineur débute avec 100 PV et aucun bouclier, puis augmente sa résistance avec ses équipements.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Décisions confirmées",
+        "body": "100 PV au départ.\nBouclier débloqué par des pièces d'armure appropriées.\nPV maximum, capacité de bouclier et réduction des dégâts évoluent selon l'équipement.\nTir allié désactivé."
+      },
+      {
+        "title": "Régénération",
+        "body": "PV et bouclier se régénèrent automatiquement et faiblement hors combat, environ 5 à 10 secondes après le dernier dégât. Délai et vitesse variables selon l'équipement ; intervalle provisoire à tester."
+      },
+      {
+        "title": "Soins actifs",
+        "body": "Kits de soin ; potions fabriquées à partir de plantes et champignons. Deux familles envisagées : soin rapide et augmentation temporaire de la régénération. Recettes, valeurs et durée à définir."
+      },
+      {
+        "title": "Retour à la base",
+        "body": "Restauration complète des PV et du bouclier disponible."
+      },
+      {
+        "title": "Dangers",
+        "body": "Lave, poison, froid, chaleur et autres dangers. Règles de dégâts, résistances et interaction avec le bouclier à définir."
+      },
+      {
+        "title": "À définir",
+        "body": "Ordre de calcul des dégâts et du bouclier, taux de régénération, éventuel coût des kits, conditions de soin et effets d'armures ; aucune valeur supplémentaire n'est validée."
+      }
+    ]
+  },
+  {
+    "id": "page-73",
+    "group": "Personnages",
+    "title": "Joueur à terre et réanimation",
+    "body": "Le partenaire peut secourir un mineur à terre ; si le secours échoue, celui-ci devient spectateur jusqu'à la fin de la vague.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "À terre",
+        "body": "Le joueur peut ramper lentement. Délai de sauvetage : 120 secondes."
+      },
+      {
+        "title": "Réanimation",
+        "body": "Le partenaire réanime pendant 6 secondes. Le joueur se relève avec 25 % de ses PV maximum. Réanimations illimitées par mission."
+      },
+      {
+        "title": "Mort et spectateur",
+        "body": "Si le délai expire sans réanimation, le joueur devient spectateur et suit la vue de son partenaire, sans contrôler son personnage. Si ce dernier survit jusqu'à la fin de la vague, réapparition au Drill Tank."
+      },
+      {
+        "title": "À définir",
+        "body": "Interruption si dégâts durant la réanimation, vitesse de ramper, état du bouclier au réveil, protection temporaire au respawn et traitement si les deux joueurs sont à terre simultanément."
+      }
+    ]
+  },
+  {
+    "id": "page-74",
+    "group": "Missions",
+    "title": "Mort et pertes de mission",
+    "body": "Risque d'extraction : une mort individuelle coûte une partie du butin, un échec collectif coûte le butin de la mission. La progression et le stock de base restent acquis.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Mort individuelle",
+        "body": "Si la réanimation échoue, le joueur passe en spectateur. À la fin de la vague, il réapparaît au Drill Tank si son partenaire a survécu. Retrait de la moitié de chaque lot de butin ramassé pendant la mission et encore présent dans son sac. Armes équipées, pioche et armures ne sont pas concernées par cette pénalité."
+      },
+      {
+        "title": "Échec collectif",
+        "body": "Si les deux joueurs meurent, retour à la base et perte de tout le butin de l'expédition. Les ressources stockées lors des missions précédentes restent disponibles pour se refaire."
+      },
+      {
+        "title": "À confirmer — équipements en cas d'échec collectif",
+        "body": "Le questionnaire indique « équipements permanents perdus » ; le détail exempte les armes, la pioche et les armures de la mort individuelle. Interprétation à confirmer pour un échec collectif uniquement : perdre aussi l'équipement emporté (dont sac à dos ?), ou uniquement le butin ? Les déblocages et le stock de base restent acquis. Proposition : garantir un kit minimal gratuit pour éviter de bloquer la progression."
+      },
+      {
+        "title": "Cas limites à définir",
+        "body": "Arrondi des quantités impaires, décès successifs, équipement trouvé en mission, sort du butin retiré, double mise à terre, traitement lors du mode survie continue et déconnexion."
+      }
+    ]
+  },
+  {
+    "id": "page-75",
+    "group": "Armes",
+    "title": "Munitions et fabrication en mission",
+    "body": "Les munitions des armes à feu sont limitées. Il doit être possible d'en fabriquer pendant une expédition.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Décisions confirmées",
+        "body": "Arme de départ : pistolet classique. Pas de tir allié. Munitions limitées et fabrication possible en mission."
+      },
+      {
+        "title": "À discuter",
+        "body": "Fabrication depuis l'inventaire ou station du Drill Tank ? Matériaux (minerais, pièces ou autre), type de munitions, temps de fabrication, capacité des chargeurs et des réserves, partage entre joueurs et accès en plein combat. Aucune recette ni quantité imposée."
+      }
+    ]
+  },
+  {
+    "id": "page-76",
+    "group": "Minage et ressources",
+    "title": "Plantes, champignons et potions",
+    "body": "Différentes plantes et champignons poussent dans les grottes. Ils servent à fabriquer des produits de soin.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Collecte confirmée",
+        "body": "Le joueur s'approche d'une plante ou d'un champignon puis appuie sur la touche d'interaction. Ramassage instantané, contrairement au ramassage automatique des minerais et du butin des monstres."
+      },
+      {
+        "title": "Utilisation envisagée",
+        "body": "Potions restaurant beaucoup de PV d'un coup ou accélérant le soin par seconde pendant un temps donné."
+      },
+      {
+        "title": "À définir",
+        "body": "Espèces par biome, apparence, rareté, emplacement, régénération des végétaux, stockage et station/lieu de fabrication des potions, recettes et quantités."
       }
     ]
   }
