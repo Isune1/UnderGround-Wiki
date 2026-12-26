@@ -85,6 +85,10 @@ window.WIKI_PAGES = [
       {
         "title": "Retour d'expédition",
         "body": "À la base, restauration complète des PV et du bouclier disponible. Les ressources déjà déposées ne sont pas perdues lors d'un échec de mission."
+      },
+      {
+        "title": "Stockage et secours confirmés",
+        "body": "Stockage commun améliorable ; dépôt automatique des ressources de mission ; pistolet classique gratuit en secours. Voir Stockage général partagé."
       }
     ]
   },
@@ -237,7 +241,7 @@ window.WIKI_PAGES = [
       },
       {
         "title": "Pertes de ressources",
-        "body": "En mort individuelle définitive, perte de la moitié de chaque lot de butin de mission dans le sac. En échec des deux joueurs, perte intégrale du butin de la mission. Les réserves déjà stockées à la base restent intactes. Voir Missions → Mort et pertes de mission."
+        "body": "Mort individuelle : moitié de chaque lot de butin transporté. Échec collectif : totalité du butin non sécurisé perdue ; coffre sécurisé du Drill Tank et stockage de base conservés."
       }
     ]
   },
@@ -330,6 +334,10 @@ window.WIKI_PAGES = [
       {
         "title": "Santé et bouclier",
         "body": "Barre de PV toujours disponible ; au départ 100 PV sans bouclier. Afficher la barre de bouclier lorsqu'une pièce équipée en fournit. Indicateur supplémentaire pour joueur à terre et spectateur à concevoir ; proposition : afficher un symbole et le temps de réanimation, sans dépendre uniquement de la couleur."
+      },
+      {
+        "title": "Style commun confirmé",
+        "body": "Menus noirs semi-transparents, inventaire armes à gauche, armures au-dessus, sac à droite. HUD arme active et munitions."
       }
     ]
   },
@@ -369,7 +377,7 @@ window.WIKI_PAGES = [
     "sections": [
       {
         "title": "Séparation de la progression et du risque",
-        "body": "Conserver les ressources déposées, la progression de base et les déblocages acquis. Le butin temporaire de mission est distinct du stockage persistant. Les règles précises sur les équipements perdus lors d'un échec complet restent à confirmer ; appliquer les pertes sans duplication ni sauvegarde incohérente."
+        "body": "Séparer stock de base, coffre sécurisé, progression permanente (pioche et sac) et équipement à risque. Appliquer pertes et transferts atomiquement sans duplication."
       }
     ]
   },
@@ -747,11 +755,15 @@ window.WIKI_PAGES = [
     "id": "page-63",
     "group": "Accueil",
     "title": "Dernières modifications",
-    "body": "V0.2.2 — Questionnaire 03 : santé, bouclier, réanimation, pertes en mission, soins et munitions. Aperçus interactifs et lecture des fiches améliorée.",
+    "body": "Questionnaire 04 — Inventaire, stockage, fabrication et pertes. Documentation mise à jour.",
     "type": "general",
     "status": "Partiel",
     "images": [],
     "sections": [
+      {
+        "title": "Questionnaire 04",
+        "body": "Sac 16 à 48 puis illimité, stacks 99/999/illimité ; stock commun 32 à 128 puis illimité ; coffre sécurisé 4 à 12 ; fabrication portable ; pioche et sac permanents."
+      },
       {
         "title": "V0.2.2 — Santé et coopération",
         "body": "100 PV au départ, bouclier via armure, régénération faible hors combat, joueur rampant à terre, 120 s de délai, 6 s de réanimation, 25 % de PV au réveil, spectateur et retour en fin de vague, règles de pertes, plantes et munitions. Contour allié progressif à cinq couleurs."
@@ -766,7 +778,7 @@ window.WIKI_PAGES = [
       },
       {
         "title": "À discuter ensuite",
-        "body": "Préciser les pertes d'équipement lors d'un échec collectif et concevoir les munitions, l'inventaire et le craft en mission."
+        "body": "Questionnaire 05 : minage, minerais et destruction des grottes."
       }
     ]
   },
@@ -973,7 +985,7 @@ window.WIKI_PAGES = [
     "id": "page-74",
     "group": "Missions",
     "title": "Mort et pertes de mission",
-    "body": "Risque d'extraction : une mort individuelle coûte une partie du butin, un échec collectif coûte le butin de la mission. La progression et le stock de base restent acquis.",
+    "body": "Mort individuelle : moitié du butin transporté perdue. Échec collectif : perte du butin non sécurisé et de l’équipement emporté, sauf pioche et sac permanents.",
     "status": "Partiel",
     "type": "general",
     "images": [],
@@ -983,16 +995,16 @@ window.WIKI_PAGES = [
         "body": "Si la réanimation échoue, le joueur passe en spectateur. À la fin de la vague, il réapparaît au Drill Tank si son partenaire a survécu. Retrait de la moitié de chaque lot de butin ramassé pendant la mission et encore présent dans son sac. Armes équipées, pioche et armures ne sont pas concernées par cette pénalité."
       },
       {
-        "title": "Échec collectif",
-        "body": "Si les deux joueurs meurent, retour à la base et perte de tout le butin de l'expédition. Les ressources stockées lors des missions précédentes restent disponibles pour se refaire."
-      },
-      {
-        "title": "À confirmer — équipements en cas d'échec collectif",
-        "body": "Le questionnaire indique « équipements permanents perdus » ; le détail exempte les armes, la pioche et les armures de la mort individuelle. Interprétation à confirmer pour un échec collectif uniquement : perdre aussi l'équipement emporté (dont sac à dos ?), ou uniquement le butin ? Les déblocages et le stock de base restent acquis. Proposition : garantir un kit minimal gratuit pour éviter de bloquer la progression."
-      },
-      {
         "title": "Cas limites à définir",
         "body": "Arrondi des quantités impaires, décès successifs, équipement trouvé en mission, sort du butin retiré, double mise à terre, traitement lors du mode survie continue et déconnexion."
+      },
+      {
+        "title": "Échec collectif confirmé",
+        "body": "Retour base ; armes et armures emportées perdues, butin non sécurisé perdu. Pioche, sac et leurs améliorations conservés. Coffre sécurisé du Drill Tank et stock général conservés. Pistolet classique gratuit disponible ; armes et armures de secours peuvent être stockées à la base."
+      },
+      {
+        "title": "À définir",
+        "body": "Sort des soins et munitions en mort individuelle et modalités exactes de perte collective."
       }
     ]
   },
@@ -1007,11 +1019,15 @@ window.WIKI_PAGES = [
     "sections": [
       {
         "title": "Décisions confirmées",
-        "body": "Arme de départ : pistolet classique. Pas de tir allié. Munitions limitées et fabrication possible en mission."
+        "body": "Munitions par famille, réserve de capacité illimitée dès le départ, hors cases du sac. Quantité consommable limitée ; fabrication nécessaire. Pistolet initial, tir allié désactivé."
       },
       {
-        "title": "À discuter",
-        "body": "Fabrication depuis l'inventaire ou station du Drill Tank ? Matériaux (minerais, pièces ou autre), type de munitions, temps de fabrication, capacité des chargeurs et des réserves, partage entre joueurs et accès en plein combat. Aucune recette ni quantité imposée."
+        "title": "Fabrication confirmée",
+        "body": "Menu du Drill Tank : extraction, fabrication de soins et munitions. Amélioration du sac à la base : station portable accessible dans l’inventaire. 30 munitions en 1 à 2 s ; un soin en 1 à 2 s."
+      },
+      {
+        "title": "À définir",
+        "body": "Recettes, familles, chargeurs, coût de station, interruption de fabrication et accès en combat."
       }
     ]
   },
@@ -1035,6 +1051,86 @@ window.WIKI_PAGES = [
       {
         "title": "À définir",
         "body": "Espèces par biome, apparence, rareté, emplacement, régénération des végétaux, stockage et station/lieu de fabrication des potions, recettes et quantités."
+      }
+    ]
+  },
+  {
+    "id": "page-77",
+    "group": "Personnages",
+    "title": "Inventaire et sac à dos",
+    "body": "Sac permanent, accessible même en combat, sans pause du monde coopératif. Les précisions écrites du questionnaire 04 remplacent les choix initiaux de 12 cases et 100 unités.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Progression confirmée",
+        "body": "16/24/32/40/48/illimité cases ; 8 cases par ligne horizontale. Stack 99 aux deux premiers niveaux, 999 de 32 à 48 cases, illimité au dernier niveau. Pioche et sac, améliorations comprises, permanents."
+      },
+      {
+        "title": "Interface confirmée",
+        "body": "Noir semi-transparent ; trois armes et pioche à gauche, armures au-dessus, grille du sac à droite. Munitions hors cases, réserve illimitée par famille, affichage sous arme et HUD de l’arme active."
+      },
+      {
+        "title": "À définir",
+        "body": "Emplacements exacts des soins, comportement des stacks partiels, coût des améliorations, navigation dans la grille illimitée."
+      }
+    ]
+  },
+  {
+    "id": "page-78",
+    "group": "Base",
+    "title": "Stockage général partagé",
+    "body": "Stock commun utilisé directement par les stations ; dépôt automatique des minerais et butins de monstres au retour.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Capacité confirmée",
+        "body": "32/64/96/128/illimité cases ; 16 par ligne horizontale ; stack illimité dès le départ. Armes et armures de réserve déposables manuellement."
+      },
+      {
+        "title": "Dépôt confirmé",
+        "body": "Armes, soins et munitions ne sont pas déposés automatiquement. Toute fabrication consomme le stock commun."
+      },
+      {
+        "title": "Propositions à valider",
+        "body": "Si plein, garder le surplus dans le sac ; transactions atomiques côté hôte pour empêcher la double dépense ; définir stockage des équipements identiques et des végétaux."
+      }
+    ]
+  },
+  {
+    "id": "page-79",
+    "group": "Drill Tank",
+    "title": "Coffre sécurisé",
+    "body": "Stockage partagé protégé même en cas d’échec collectif.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Capacité confirmée",
+        "body": "4/6/8/10/12 cases ; stack illimité dès le départ."
+      },
+      {
+        "title": "À définir",
+        "body": "Types d’objets admissibles, transfert au retour ou après échec si stock général plein, coût des améliorations."
+      }
+    ]
+  },
+  {
+    "id": "page-80",
+    "group": "Personnages",
+    "title": "Échange et dépôt d’objets",
+    "body": "Déposer les objets au sol pour les partager : représentation par petit sac en cuir, nom et quantité affichés au-dessus lorsqu’il est visé.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Proposition à valider",
+        "body": "Choix de quantité : unité, moitié, quantité personnalisée, stack entier. Interaction manuelle pour éviter de reprendre immédiatement son propre dépôt."
       }
     ]
   }
