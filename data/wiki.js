@@ -110,7 +110,12 @@ window.WIKI_PAGES = [
     "status": "Partiel",
     "type": "cave",
     "images": [],
-    "sections": []
+    "sections": [
+      {
+        "title": "Minerais — règle confirmée",
+        "body": "Tous les minerais disponibles ; fréquence des gisements rares croissante selon biome. Voir Apparition des gisements par biome."
+      }
+    ]
   },
   {
     "id": "page-7",
@@ -120,7 +125,12 @@ window.WIKI_PAGES = [
     "status": "Partiel",
     "type": "cave",
     "images": [],
-    "sections": []
+    "sections": [
+      {
+        "title": "Minerais — règle confirmée",
+        "body": "Tous les minerais disponibles ; fréquence des gisements rares croissante selon biome. Voir Apparition des gisements par biome."
+      }
+    ]
   },
   {
     "id": "page-8",
@@ -130,7 +140,12 @@ window.WIKI_PAGES = [
     "status": "Partiel",
     "type": "cave",
     "images": [],
-    "sections": []
+    "sections": [
+      {
+        "title": "Minerais — règle confirmée",
+        "body": "Tous les minerais disponibles ; fréquence des gisements rares croissante selon biome. Voir Apparition des gisements par biome."
+      }
+    ]
   },
   {
     "id": "page-9",
@@ -226,7 +241,7 @@ window.WIKI_PAGES = [
     "id": "page-17",
     "group": "Minage et ressources",
     "title": "Minage et butin",
-    "body": "Minerais cassés et butin de monstres au sol ; collecte automatique à proximité si l'inventaire dispose de place. Équipements et végétaux collectés manuellement. Dépôt à la base après extraction.",
+    "body": "Gisements au sol uniquement, destructibles ; terrain fixe. Minage en combat ou entre vagues ; butin à destruction complète et collecte automatique si place. Voir fiches détaillées.",
     "status": "Partiel",
     "type": "general",
     "images": [],
@@ -755,11 +770,15 @@ window.WIKI_PAGES = [
     "id": "page-63",
     "group": "Accueil",
     "title": "Dernières modifications",
-    "body": "Questionnaire 04 — Inventaire, stockage, fabrication et pertes. Documentation mise à jour.",
+    "body": "V0.2.4 — Questionnaire 05 : minage, raretés, pioches et minerais.",
     "type": "general",
     "status": "Partiel",
     "images": [],
     "sections": [
+      {
+        "title": "Questionnaire 05",
+        "body": "Six raretés universelles, gisements au sol, fissures, six pioches, douze minerais et tables de probabilités proposées."
+      },
       {
         "title": "Questionnaire 04",
         "body": "Sac 16 à 48 puis illimité, stacks 99/999/illimité ; stock commun 32 à 128 puis illimité ; coffre sécurisé 4 à 12 ; fabrication portable ; pioche et sac permanents."
@@ -778,7 +797,7 @@ window.WIKI_PAGES = [
       },
       {
         "title": "À discuter ensuite",
-        "body": "Questionnaire 05 : minage, minerais et destruction des grottes."
+        "body": "Questionnaire 06 : structure et génération des grottes."
       }
     ]
   },
@@ -1131,6 +1150,124 @@ window.WIKI_PAGES = [
       {
         "title": "Proposition à valider",
         "body": "Choix de quantité : unité, moitié, quantité personnalisée, stack entier. Interaction manuelle pour éviter de reprendre immédiatement son propre dépôt."
+      }
+    ]
+  },
+  {
+    "id": "page-81",
+    "group": "Minage et ressources",
+    "title": "Raretés universelles",
+    "body": "Six raretés pour minerais, gisements, butins et équipements.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Décisions confirmées",
+        "body": "Commun gris ; peu commun vert ; rare bleu ; épique violet ; légendaire jaune doré ; mythique rouge brillant."
+      },
+      {
+        "title": "Proposition visuelle",
+        "body": "Couleurs indicatives #a3a8b0, #43ce65, #378bff, #ad52f5, #f4c542, #ff3434 ; bordures d'inventaire et icônes."
+      }
+    ]
+  },
+  {
+    "id": "page-82",
+    "group": "Minage et ressources",
+    "title": "Gisements et destruction",
+    "body": "Gisements exclusivement au sol ; terrain non destructible. Minage à tout moment, clic ou maintien, butin uniquement à destruction complète.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Décisions confirmées",
+        "body": "Apparition aléatoire initiale et à chaque début de nouvelle vague ; icônes sur la carte colorées selon rareté ; pas de scanner ni ressources cachées. Rocher avec pépites colorées ; fissures de même couleur sous 75 %, 50 %, 25 %, destruction à 0 PV. Particules et sons. Quantité aléatoire, collecte automatique si place."
+      },
+      {
+        "title": "Propositions à valider",
+        "body": "PV par rareté : 100/200/400/800/1600/3200. Conserver anciens gisements ; éviter collisions, joueurs et passages ; plafond de gisements à définir."
+      }
+    ]
+  },
+  {
+    "id": "page-83",
+    "group": "Minage et ressources",
+    "title": "Pioches et progression",
+    "body": "Six pioches permanentes sans usure, apparence différente à chaque niveau, vitesse et puissance améliorables.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Accès confirmé",
+        "body": "Commune jusqu'à rare ; peu commune jusqu'à épique ; rare jusqu'à légendaire ; épique jusqu'à mythique ; légendaire tous dont mythique environ 4 coups ; mythique tous en un coup."
+      },
+      {
+        "title": "Équilibrage proposé",
+        "body": "Dégâts 50/100/200/400/800/3200 ; PV des gisements 100/200/400/800/1600/3200. Vitesses et coûts à définir."
+      }
+    ]
+  },
+  {
+    "id": "page-84",
+    "group": "Minage et ressources",
+    "title": "Table de butin des gisements",
+    "body": "Rareté du gisement distincte de celle du minerai obtenu. Colonnes dans l'ordre commun, peu commun, rare, épique, légendaire, mythique.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Ligne commune confirmée",
+        "body": "75 / 15 / 7.5 / 2.5 / 0 / 0 %"
+      },
+      {
+        "title": "Autres lignes proposées",
+        "body": "Peu commun: 15 / 60 / 18 / 6 / 1 / 0 %\nRare: 5 / 15 / 55 / 19 / 5 / 1 %\nÉpique: 0 / 5 / 15 / 55 / 20 / 5 %\nLégendaire: 0 / 0 / 5 / 20 / 60 / 15 %\nMythique: 0 / 0 / 0 / 10 / 30 / 60 %"
+      },
+      {
+        "title": "À valider",
+        "body": "Tirage indépendant par unité ; quantité aléatoire à définir ; choix entre les deux minerais d'une rareté à définir."
+      }
+    ]
+  },
+  {
+    "id": "page-85",
+    "group": "Minage et ressources",
+    "title": "Catalogue des douze minerais",
+    "body": "Deux minerais par rareté, communs à tous les biomes.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Noms proposés",
+        "body": "Commun : Fer, Cuivre\nPeu commun : Argent, Titane\nRare : Cobalt, Azurite\nÉpique : Étherium, Violex\nLégendaire : Aurium, Solarite\nMythique : Rubidium-X, Néxium"
+      },
+      {
+        "title": "À définir",
+        "body": "Apparences, recettes, utilités et probabilités entre les deux minerais."
+      }
+    ]
+  },
+  {
+    "id": "page-86",
+    "group": "Minage et ressources",
+    "title": "Apparition des gisements par biome",
+    "body": "Tous les minerais accessibles dans chaque biome ; davantage de gisements rares dans les grottes avancées.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Distribution proposée",
+        "body": "Ordre commun à mythique :\nClassique : 50/28/14/6/1,8/0,2 %\nGlace : 28/30/23/13/5/1 %\nLave : 15/22/27/21/11/4 %"
+      },
+      {
+        "title": "À définir",
+        "body": "Nombre initial et par vague, plafond, influence des vagues selon mission, règles de placement."
       }
     ]
   }
