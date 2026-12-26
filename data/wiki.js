@@ -114,6 +114,14 @@ window.WIKI_PAGES = [
       {
         "title": "Minerais — règle confirmée",
         "body": "Tous les minerais disponibles ; fréquence des gisements rares croissante selon biome. Voir Apparition des gisements par biome."
+      },
+      {
+        "title": "Dangers confirmés",
+        "body": "Chutes de pierres"
+      },
+      {
+        "title": "Structure confirmée",
+        "body": "Génération procédurale, 30 vagues, brouillard croissant, quatre difficultés."
       }
     ]
   },
@@ -129,6 +137,14 @@ window.WIKI_PAGES = [
       {
         "title": "Minerais — règle confirmée",
         "body": "Tous les minerais disponibles ; fréquence des gisements rares croissante selon biome. Voir Apparition des gisements par biome."
+      },
+      {
+        "title": "Dangers confirmés",
+        "body": "Sol glissant et blizzards"
+      },
+      {
+        "title": "Structure confirmée",
+        "body": "Génération procédurale, 30 vagues, brouillard croissant, quatre difficultés."
       }
     ]
   },
@@ -144,6 +160,14 @@ window.WIKI_PAGES = [
       {
         "title": "Minerais — règle confirmée",
         "body": "Tous les minerais disponibles ; fréquence des gisements rares croissante selon biome. Voir Apparition des gisements par biome."
+      },
+      {
+        "title": "Dangers confirmés",
+        "body": "Éruptions, magma et lave"
+      },
+      {
+        "title": "Structure confirmée",
+        "body": "Génération procédurale, 30 vagues, brouillard croissant, quatre difficultés."
       }
     ]
   },
@@ -201,7 +225,7 @@ window.WIKI_PAGES = [
     "id": "page-14",
     "group": "Missions",
     "title": "Expédition par vagues",
-    "body": "Combattre, miner et récupérer les loots. Après chaque vague, pause libre sans compte à rebours obligatoire. Les joueurs décident de lancer la suivante ou de retourner au Drill Tank pour extraire. Difficulté croissante, mini-boss et boss. Durée libre.",
+    "body": "Expédition de 30 vagues maximum ; pauses libres entre vagues, déclenchement volontaire et extraction au Drill Tank. Voir calendrier et difficultés.",
     "status": "Partiel",
     "type": "general",
     "images": [],
@@ -312,7 +336,7 @@ window.WIKI_PAGES = [
     "id": "page-21",
     "group": "Progression",
     "title": "Déblocages",
-    "body": "Améliorer armes, armures, outils, robots et base ; débloquer des grottes et vaincre des boss. Conditions à définir.",
+    "body": "Classique initiale ; atteindre vague 20 classique débloque glace ; atteindre vague 20 glace débloque lave. Retour aux anciens biomes et choix de difficulté. À confirmer : atteindre ou terminer V20.",
     "status": "Partiel",
     "type": "general",
     "images": [],
@@ -770,11 +794,15 @@ window.WIKI_PAGES = [
     "id": "page-63",
     "group": "Accueil",
     "title": "Dernières modifications",
-    "body": "V0.2.4 — Questionnaire 05 : minage, raretés, pioches et minerais.",
+    "body": "V0.2.5 — Questionnaire 06 : grottes, vagues, difficulté et bestiaire.",
     "type": "general",
     "status": "Partiel",
     "images": [],
     "sections": [
+      {
+        "title": "Questionnaire 06",
+        "body": "Génération procédurale, carte, dangers, 30 vagues, quatre difficultés, familles de monstres."
+      },
       {
         "title": "Questionnaire 05",
         "body": "Six raretés universelles, gisements au sol, fissures, six pioches, douze minerais et tables de probabilités proposées."
@@ -797,7 +825,7 @@ window.WIKI_PAGES = [
       },
       {
         "title": "À discuter ensuite",
-        "body": "Questionnaire 06 : structure et génération des grottes."
+        "body": "Questionnaire 07 : familles de monstres et comportements."
       }
     ]
   },
@@ -1188,6 +1216,10 @@ window.WIKI_PAGES = [
       {
         "title": "Propositions à valider",
         "body": "PV par rareté : 100/200/400/800/1600/3200. Conserver anciens gisements ; éviter collisions, joueurs et passages ; plafond de gisements à définir."
+      },
+      {
+        "title": "Précisions questionnaire 06 confirmées",
+        "body": "Nombre aléatoire de nouveaux gisements à chaque début de vague ; anciens conservés jusqu'à fin de mission ; carte uniquement après découverte."
       }
     ]
   },
@@ -1268,6 +1300,120 @@ window.WIKI_PAGES = [
       {
         "title": "À définir",
         "body": "Nombre initial et par vague, plafond, influence des vagues selon mission, règles de placement."
+      }
+    ]
+  },
+  {
+    "id": "page-87",
+    "group": "Grottes",
+    "title": "Génération procédurale",
+    "body": "Grotte entièrement procédurale, taille variable, une grande cavité centrale avec Drill Tank, 6 à 10 moyennes et environ 10 petites, tunnels interconnectés et hauteurs variables.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Confirmé",
+        "body": "Variété de formes et de configurations ; terrain fixe, gisements destructibles uniquement."
+      },
+      {
+        "title": "Propositions à valider",
+        "body": "Seed, graphe connecté, accès sans double saut aux zones indispensables, validation des chemins joueurs et monstres, boucles et variations de géométrie."
+      }
+    ]
+  },
+  {
+    "id": "page-88",
+    "group": "Interfaces",
+    "title": "Minicarte et exploration",
+    "body": "Minicarte en haut à droite, grande carte touche M, révélation progressive. Gisements découverts seulement, icônes selon rareté ; ennemis en points rouges.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Propositions à valider",
+        "body": "Losanges pour gisements, exploration partagée, carte noire semi-transparente, distinction des hauteurs."
+      }
+    ]
+  },
+  {
+    "id": "page-89",
+    "group": "Grottes",
+    "title": "Dangers et visibilité",
+    "body": "Grottes sombres mais visibilité minimale sans lampe ; brouillard croissant avec les vagues ; température ambiante visuelle uniquement.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Confirmé",
+        "body": "Classique : chutes de pierres aléatoires autour des joueurs. Glace : sol légèrement glissant, blizzards repoussant et blessant. Lave : petites éruptions, projections de magma, coulées de lave et embrasement."
+      },
+      {
+        "title": "Propositions à valider",
+        "body": "Avertissements avant danger, intensité et fréquence réglables, amélioration de lampe contre brouillard."
+      }
+    ]
+  },
+  {
+    "id": "page-90",
+    "group": "Missions",
+    "title": "Calendrier des 30 vagues",
+    "body": "Maximum 30 vagues par expédition classique ; nombre d'ennemis normaux croissant.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Composition confirmée",
+        "body": "V5 : 1 mini-boss ; V10 : 1 boss + 1 mini-boss ; V15 : 2 mini-boss ; V20 : 1 boss + 2 mini-boss ; V25 : 3 mini-boss ; V30 : 2 boss + 3 mini-boss. Normaux en complément."
+      },
+      {
+        "title": "Rotation confirmée",
+        "body": "Boss V10 aléatoire, autre boss V20, les deux V30. Mini-boss variés aléatoirement."
+      },
+      {
+        "title": "Propositions à valider",
+        "body": "Mini-boss distincts dans une vague, priorité aux moins rencontrés ; modalités de fin V30."
+      }
+    ]
+  },
+  {
+    "id": "page-91",
+    "group": "Missions",
+    "title": "Difficultés et puissance des vagues",
+    "body": "Facile ×0,75 ; normal ×1 ; difficile ×1,25 ; cauchemar ×1,5 sur PV, dégâts et récompenses.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Confirmé",
+        "body": "Puissance et nombre des ennemis augmentent à chaque vague ; retour base pour améliorer équipement."
+      },
+      {
+        "title": "Équilibrage proposé",
+        "body": "PV = base × difficulté × 1,10^(vague−1) ; dégâts = base × difficulté × 1,06^(vague−1). Quantité moyenne de butin multipliée ; pondération des raretés supérieures puis normalisation à 100 %. Valeurs à tester."
+      }
+    ]
+  },
+  {
+    "id": "page-92",
+    "group": "Bestiaire",
+    "title": "Familles et navigation des monstres",
+    "body": "3 familles normales, 3 variantes mini-boss, 2 boss ; mêmes familles dans chaque biome avec apparence adaptée et attaques différentes pour mini-boss et boss.",
+    "status": "Partiel",
+    "type": "general",
+    "images": [],
+    "sections": [
+      {
+        "title": "Confirmé",
+        "body": "Apparition aléatoire et depuis tunnels/cavités ; navigation fiable ; ennemis visibles sur minicarte."
+      },
+      {
+        "title": "Propositions à valider",
+        "body": "Recalcul de chemin, détection de blocage, repositionnement accessible hors champ en dernier recours ; pas de suppression silencieuse de butin."
       }
     ]
   }
